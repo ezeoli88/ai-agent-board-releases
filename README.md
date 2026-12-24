@@ -126,7 +126,7 @@ Set a time limit per run, a spend limit per session and a monthly budget in Sett
 
 ### Preview
 
-Run your dev server in the session's own copy of the folder, and see the change in the app before you merge it.
+Run your dev server in the session's own copy of the folder, and see the change in the app before you merge it, on your computer or on your phone.
 
 ### Remote Access
 
