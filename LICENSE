@@ -1,0 +1,33 @@
+Agent Board License
+
+Copyright (c) 2026 Ezequiel Olivera. All rights reserved.
+
+"Agent Board" means the ai-agent-board package, the programs it downloads, and
+the Agent Board app for Android.
+
+1. You may download, install and use Agent Board free of charge, for personal
+   or commercial work, on any number of devices.
+
+2. What you make with Agent Board is yours. This license gives its author no
+   rights over your code, your data or your results.
+
+3. Without written permission from the author, you may not:
+   a. sell, rent, sublicense or redistribute Agent Board, or offer it to others
+      as a hosted service;
+   b. modify Agent Board, or make other products from it;
+   c. decompile or reverse engineer Agent Board, except where the law allows it
+      regardless of this license.
+   You may share links to its official downloads.
+
+4. Agent Board includes third-party components, which keep their own licenses.
+   Nothing here limits the rights that those licenses give you.
+
+5. The source code of Agent Board is not part of this license. Versions up to
+   0.8.0 were published under the MIT License, and those versions keep it.
+
+6. AGENT BOARD IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN
+   ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+   WITH AGENT BOARD OR ITS USE.
