@@ -24,6 +24,7 @@ Sessions &bull; Specs &bull; Live steps &bull; Checks &bull; Diff review &bull; 
 - **All your sessions in one list**, grouped by folder, whichever agent runs them. You can see at a glance which ones wait for you.
 - **The chat is the page.** What the agent did, the files it changed, your checks and the diffs are in the conversation, where they happened.
 - **The steps are always in sight**: the agent's own plan, marked as it advances, and what is left until the merge.
+- **It can look for work, and learn from you.** Turn on the proactive agent and it proposes sessions from your issues and your PRs. Write to it in its own chat, and give it a name. Nothing starts without your OK.
 
 It ships as a single **native binary**, a download of about 6 MB. No Docker and no database to set up.
 
@@ -110,6 +111,20 @@ The same sessions in columns, for all your folders or only one. Each card shows 
 | **Failed** | The run ended with an error. You can try again |
 | **Canceled** | You stopped it. A session goes on with a new message |
 
+### Proactive Agent
+
+<img alt="The chat of the proactive agent, with something that it learned and a session that it prepared because the user asked for it" src="https://raw.githubusercontent.com/ezeoli88/ai-agent-board-releases/main/docs/images/proactive.webp" />
+
+It is off until you turn it on, at the top of the list of sessions. Then, for all your folders on GitHub, or the ones you choose:
+
+- **It proposes work.** Every 15 minutes it looks for the open issues that you wrote, and for the PRs of your sessions with failed checks or conflicts. It proposes up to 5 sessions a day, and you accept or discard each one. Two work at once, and the others wait for their turn.
+- **You can write to it.** Ask how things go, ask for a task or a spec, or tell it something to remember, in your language. It prepares it, and you start it or not. A spec starts with the questions that its agent has for you. Codex answers.
+- **It learns what you repeat.** Once a day Codex reads what you said in your new sessions and suggests what the agents should remember, such as "prices are always in cents". You approve it for one folder or for all of them, correct it or delete it in **Memory**, where you can also write your own.
+- **It shows its work.** Its character moves only while it looks at GitHub, thinks or answers you, and shows when it has something for you. **Activity** has what it looked at, what it left out and why, and what it spent. Each session says what it remembered.
+- **It has the name and the model you want.** Change them in its **Settings**: the chat and the daily review each have their own model of Codex and effort. The notices on your phone have its name too.
+
+It never merges, and it writes nothing on GitHub. The issues of other people are not read. The same switch stops it all, also from your phone, with the sessions that it started, which keep their files.
+
 ### Analytics and Limits
 
 <img alt="Analytics: spend, runs that finished well, average time, tokens, monthly budget and spend per day" src="https://raw.githubusercontent.com/ezeoli88/ai-agent-board-releases/main/docs/images/analytics.webp" />
@@ -152,7 +167,7 @@ Only the devices you link get in, and you can unlink them at any time. It works 
 
 ### Your Data
 
-Sessions and settings are stored in a local SQLite database, and your API keys and tokens are encrypted with AES-256-GCM. The agents talk to their own providers, and the app talks to GitHub or GitLab when you create a PR.
+Sessions and settings are stored in a local SQLite database, and your API keys and tokens are encrypted with AES-256-GCM. The agents talk to their own providers. The app talks to GitHub or GitLab when you create a PR, and to GitHub every 15 minutes while the proactive agent is on.
 
 Light and dark themes are included, and the app follows your system preference.
 
