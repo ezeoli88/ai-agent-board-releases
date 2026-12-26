@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72">
+  <!-- A card of the board with a face -->
+  <defs>
+    <linearGradient id="back" x1="18" y1="18" x2="90" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3E4FFF" />
+      <stop offset="1" stop-color="#8B2BF5" />
+    </linearGradient>
+  </defs>
+  <rect x="18" y="18" width="72" height="72" rx="17" fill="url(#back)" />
+  <rect x="36" y="31" width="42" height="46" rx="11" fill="#fff" fill-opacity=".38" transform="rotate(13 57 54)" />
+  <g transform="rotate(-5 52 54)">
+    <rect x="30" y="31" width="44" height="47" rx="11.5" fill="#fff" />
+    <rect x="39.6" y="45.8" width="7.5" height="15.6" rx="3.75" fill="#141B3D" />
+    <rect x="56.9" y="45.8" width="7.5" height="15.6" rx="3.75" fill="#141B3D" />
+  </g>
+</svg>
