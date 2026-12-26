@@ -4,7 +4,7 @@
 
 **A visual dashboard for managing autonomous AI coding agents.**
 
-Sessions &bull; Specs &bull; Live steps &bull; Checks &bull; Diff review &bull; One-click PRs &bull; Analytics &bull; MCP
+Sessions &bull; Live steps &bull; Checks &bull; Diff review &bull; One-click PRs &bull; Analytics &bull; MCP
 
 [![npm version](https://img.shields.io/npm/v/ai-agent-board?color=blue&label=npm)](https://www.npmjs.com/package/ai-agent-board)
 [![License: free to use](https://img.shields.io/badge/license-free%20to%20use-yellow)](https://github.com/ezeoli88/ai-agent-board-releases/blob/main/LICENSE)
@@ -81,21 +81,6 @@ Each run of the agent ends with a block in the chat:
 - **Checks** of the folder, such as lint, tests and build. `agent-board` detects them from your project, runs them after each turn if you want, and can let the agent fix the ones that fail.
 - **Restore**, to put the files back as they were at the end of that turn, or before the agent started. It can be undone.
 
-### Specs
-
-For bigger features, choose **Spec first**. It is the same conversation, with the document next to the chat:
-
-<img alt="A spec ready to code, with the chat on the left and the document on the right" src="https://raw.githubusercontent.com/ezeoli88/ai-agent-board-releases/main/docs/images/spec.webp" />
-
-1. **Clarify the idea**: describe it and attach notes, screenshots or wireframes. The agent asks one question at a time until you confirm a brief.
-2. **Write the spec**: user stories with Given/When/Then criteria, the approach, the project's commands and an ordered list of tasks.
-3. **Check gaps**: the agent checks that the spec and its tasks cover the brief, and lists what is missing. Coding is blocked until there are no gaps, unless you choose to go on anyway.
-4. **Code**: the tasks run on one branch, in a worktree of their own, with one commit per task. Independent tasks that touch different files can run **in parallel**, up to 4 at once.
-5. **Checks and review**: an agent runs the project's commands on the finished branch. You can also ask for an **AI review**, where an agent reads the changes without touching them and lists its findings.
-6. **Pull request**: one for the whole branch, or a local merge.
-
-Specs run with Claude Code, Codex, Gemini and Copilot.
-
 ### Board
 
 <img alt="The board, with the sessions of every folder in columns by state" src="https://raw.githubusercontent.com/ezeoli88/ai-agent-board-releases/main/docs/images/board.webp" />
@@ -106,8 +91,8 @@ The same sessions in columns, for all your folders or only one. Each card shows 
 |-------|---------------|
 | **To Do** | Saved for later, not started |
 | **In Progress** | The agent is working |
-| **In Review** | It is your turn: a question to answer, a brief or a spec to confirm, changes to review, or an open PR |
-| **Done** | Merged, or marked as done |
+| **In Review** | It is your turn: changes to review, or an open PR |
+| **Done** | Merged |
 | **Failed** | The run ended with an error. You can try again |
 | **Canceled** | You stopped it. A session goes on with a new message |
 
@@ -118,7 +103,7 @@ The same sessions in columns, for all your folders or only one. Each card shows 
 It is off until you turn it on, at the top of the list of sessions. Then, for all your folders on GitHub, or the ones you choose:
 
 - **It proposes work.** Every 15 minutes it looks for the open issues that you wrote, and for the PRs of your sessions with failed checks or conflicts. It proposes up to 5 sessions a day, and you accept or discard each one. Two work at once, and the others wait for their turn.
-- **You can write to it.** Ask how things go, ask for a task or a spec, or tell it something to remember, in your language. It prepares it, and you start it or not. A spec starts with the questions that its agent has for you. Codex answers.
+- **You can write to it.** Ask how things go, ask for a session, or tell it something to remember, in your language. It prepares it, and you start it or not. Codex answers.
 - **It learns what you repeat.** Once a day Codex reads what you said in your new sessions and suggests what the agents should remember, such as "prices are always in cents". You approve it for one folder or for all of them, correct it or delete it in **Memory**, where you can also write your own.
 - **It shows its work.** Its character moves only while it looks at GitHub, thinks or answers you, and shows when it has something for you. **Activity** has what it looked at, what it left out and why, and what it spent. Each session says what it remembered.
 - **It has the name and the model you want.** Change them in its **Settings**: the chat and the daily review each have their own model of Codex and effort. The notices on your phone have its name too.
@@ -136,7 +121,7 @@ Set a time limit per run, a spend limit per session and a monthly budget in Sett
 ### Git Integration
 
 - **GitHub and GitLab.com**: connect with a personal access token to create the pull request (or merge request), ask the agent for changes on it and update it with the new commits.
-- **Local merge**: for repos without a GitHub or GitLab remote, and for specs in any repo. It merges the branch into its target branch, stops on conflicts or uncommitted changes, and never discards anything.
+- **Local merge**: for repos without a GitHub or GitLab remote. It merges the branch into its target branch, stops on conflicts or uncommitted changes, and never discards anything.
 - **Conflicts**: open VS Code at the session's worktree to resolve them.
 
 ### Preview
@@ -155,7 +140,7 @@ Use the app from your phone or another computer, also away from home, over your 
 
 From the phone you can also go through the folders of your computer and pick the one to work in. The app shows only the names of folders there, never files.
 
-**On Android there is also an app.** It shows the same screens, and a notice when an agent finishes, fails or has a question, which you can answer from the notification. Choose **Get the app** in **Settings > Remote access** and scan its two codes: one installs it, and the other links it. The app is not in Google Play, so Android asks you to allow the installation, and Play Protect can stop to offer a scan: choose **Scan app**, or **More details > Install without scanning**. A mark on the phone icon tells when there is a new version. Notices are encrypted for your phone and need Google Play services, but no account.
+**On Android there is also an app.** It shows the same screens, and a notice when an agent finishes or fails, which you can answer from the notification, or when the proactive agent has something for you. Choose **Get the app** in **Settings > Remote access** and scan its two codes: one installs it, and the other links it. The app is not in Google Play, so Android asks you to allow the installation, and Play Protect can stop to offer a scan: choose **Scan app**, or **More details > Install without scanning**. A mark on the phone icon tells when there is a new version. Notices are encrypted for your phone and need Google Play services, but no account.
 
 <img alt="The Android app: linking the phone, answering an agent from its notification, and updating the app" src="https://raw.githubusercontent.com/ezeoli88/ai-agent-board-releases/main/docs/images/android-app.webp" />
 
